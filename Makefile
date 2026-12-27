@@ -1,6 +1,6 @@
 CC = gcc
 
-CFLAGS_ALL = -Wall -Wextra -Wno-unused-parameter -I./include -Ilib -L./lib -lSDL3 -lm
+CFLAGS_ALL = -Wall -Wextra -Wno-unused-parameter -I./include -Ilib -L./lib -lSDL3 -lSDL3_ttf -lm
 
 SOURCES = src/main.c
 
