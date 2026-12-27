@@ -1,0 +1,6 @@
+-Wall
+-Wextra
+-Wno-unused-parameter
+-I./include
+-L./lib
+-lSDL3
